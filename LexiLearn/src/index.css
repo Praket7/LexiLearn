@@ -1,0 +1,52 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pastel-blue: #D0E8FF;
+  --color-pastel-pink: #FFD6E8;
+  --color-pastel-purple: #E6D4FF;
+  --color-pastel-yellow: #FFF2C2;
+  --color-pastel-green: #D6FFD9;
+  --color-pastel-white: #F8FAFC;
+}
+
+@layer base {
+  :root {
+    --bg-gradient: linear-gradient(to bottom, #030308 0%, #08071a 50%, #020205 100%);
+  }
+
+  body {
+    background: var(--bg-gradient);
+    background-attachment: fixed;
+    font-family: 'Inter', system-ui, sans-serif;
+    color: #f1f5f9;
+    margin: 0;
+    min-height: 100vh;
+    overflow-x: hidden;
+  }
+}
+
+/* Glassmorphism & Custom Glow Utilities */
+.glass-panel {
+  background: rgba(13, 12, 34, 0.45);
+  backdrop-filter: blur(12px);
+  -webkit-backdrop-filter: blur(12px);
+  border: 1px solid rgba(255, 255, 255, 0.08);
+}
+
+.text-glow-pink {
+  text-shadow: 0 0 10px rgba(255, 0, 127, 0.5), 0 0 20px rgba(255, 0, 127, 0.2);
+}
+
+.text-glow-blue {
+  text-shadow: 0 0 10px rgba(59, 130, 246, 0.5), 0 0 20px rgba(59, 130, 246, 0.2);
+}
+
+.glow-pink-hover:hover {
+  box-shadow: 0 0 20px rgba(255, 0, 127, 0.3);
+  border-color: rgba(255, 0, 127, 0.5);
+}
+
+.glow-blue-hover:hover {
+  box-shadow: 0 0 20px rgba(59, 130, 246, 0.3);
+  border-color: rgba(59, 130, 246, 0.5);
+}
